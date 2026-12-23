@@ -1,4 +1,4 @@
-# 🎮 Harshit Bohara | Roblox Developer
+# 🎮 Harry | Roblox Developer
 
 > Aspiring Roblox Developer & Software Developer
 
@@ -129,17 +129,6 @@ ns.
 
 ---
 
-# 🎯 2026 Goals
-
-- Publish My First Roblox Game
-- Complete 10+ Roblox Systems
-- Master Lua Scripting
-- Learn Advanced Roblox Development
-- Build a Professional Portfolio
-- Improve Python Skills
-
----
-
 # 📫 Contact
 
 ### Roblox
@@ -148,6 +137,6 @@ ns.
 ### GitHub
 **Harry11188**
 
----
+## Discord
+**harrydagoattt**
 
-⭐ Thanks for visiting my portfolio!
